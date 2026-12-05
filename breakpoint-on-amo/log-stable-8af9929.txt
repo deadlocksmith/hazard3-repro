@@ -1,0 +1,9 @@
+No breakpoint
+mcause = 11
+word   = 11111112
+Breakpoint on lr.w
+mcause = 3
+mepc   = breakpoint address
+word   = 11111111
+Breakpoint on amoadd.w
+Max cycles reached

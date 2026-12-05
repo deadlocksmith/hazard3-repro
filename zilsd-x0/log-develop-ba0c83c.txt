@@ -1,0 +1,11 @@
+ld a0 (sanity check)
+lo = aaaa0001
+hi = bbbb0002
+ld x0
+ra = bbbb0002
+sd x0
+lo = 00000000
+hi = deadbeef
+ld x0 must not write x1
+CPU requested halt. Exit code -1
+Ran for 15461 cycles
