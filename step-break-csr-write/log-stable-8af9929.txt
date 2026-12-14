@@ -1,0 +1,6 @@
+Enabling single-step
+In breakpoint: mscratch = 1
+After breakpoint: mscratch = 1
+CSR write under the step break should be inhibited
+CPU requested halt. Exit code -1
+Ran for 6908 cycles

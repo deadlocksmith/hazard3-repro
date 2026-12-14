@@ -1,0 +1,19 @@
+ld with base register t2, entered at 0x0fc
+a0     = aaaa0001
+a1     = bbbb0002
+auipc  = block + 0x108
+ld with base register t2, after the bne at 0x102
+a0     = aaaa0001
+a1     = bbbb0002
+auipc  = block + 0x10c
+ld with base register t1, entered at 0x0fc
+a0     = aaaa0001
+a1     = bbbb0002
+auipc  = block + 0x108
+ld with base register t1, after the bne at 0x102
+a0     = 00001111
+a1     = 00002222
+auipc  = block + 0x104
+ld and auipc should give the same results as when entered at 0x0fc
+CPU requested halt. Exit code -1
+Ran for 45219 cycles

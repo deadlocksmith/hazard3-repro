@@ -1,0 +1,15 @@
+icount.u, tcontrol.mpte = 0
+mcause = 8
+mepc   = other
+icount.u, tcontrol.mpte = 1
+mcause = 3
+mepc   = second instruction
+U-mode execute breakpoint, tcontrol.mpte = 0
+mcause = 8
+mepc   = other
+U-mode execute breakpoint, tcontrol.mpte = 1
+mcause = 3
+mepc   = second instruction
+U-mode trigger should fire whatever tcontrol.mte
+CPU requested halt. Exit code -1
+Ran for 15603 cycles

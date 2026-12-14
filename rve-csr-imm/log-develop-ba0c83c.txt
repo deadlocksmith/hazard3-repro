@@ -1,0 +1,15 @@
+csrrwi mscratch, 15
+mcause   = 0
+mscratch = 0000000f
+csrrwi mscratch, 16
+mcause   = 2
+mscratch = 00000000
+csrrsi mscratch, 16
+mcause   = 2
+mscratch = 00000001
+csrrci mscratch, 31
+mcause   = 2
+mscratch = ffffffff
+CSR immediate instructions should accept uimm 16 to 31 on RV32E
+CPU requested halt. Exit code -1
+Ran for 20203 cycles

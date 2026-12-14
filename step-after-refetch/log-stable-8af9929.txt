@@ -1,0 +1,12 @@
+Step over nop
+mcause = 3
+mepc   = next instruction
+Step over fence.i
+mcause = 0
+mepc   = other
+Step over pmpaddr0 write
+mcause = 0
+mepc   = other
+each step should break with mepc after the stepped instruction
+CPU requested halt. Exit code -1
+Ran for 9939 cycles
